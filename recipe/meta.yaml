@@ -3,7 +3,7 @@
 
 package:
   name: r-lhs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a820140d3da98a20440f6ffeac8322cc9fa7453d13bcd56c896f38c5b47a8d76
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
